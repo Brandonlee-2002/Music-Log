@@ -1,4 +1,4 @@
-# AI Music Journal
+# AI Music Journal Log
 
 A personal music listening journal powered by the [Anthropic Claude API](https://anthropic.com). Log songs as you listen, rate them, tag your mood — then get AI-generated weekly insights about your taste, streamed in real time.
 
@@ -33,7 +33,7 @@ A personal music listening journal powered by the [Anthropic Claude API](https:/
 
 2. Open `index.html` directly in your browser — no server needed.
 
-3. Get a free API key at [console.anthropic.com](https://console.anthropic.com) and paste it into the app (only needed for insights, not for logging).
+3. Get an API key at [console.anthropic.com](https://console.anthropic.com) (requires a small credit top-up — $5 lasts hundreds of requests) and paste it into the app (only needed for insights, not for logging).
 
 4. Log a few songs, then click **Weekly insights**.
 
@@ -113,7 +113,7 @@ After pushing to GitHub:
 
 1. Go to your repo → **Settings** → **Pages**
 2. Set source to **Deploy from a branch** → `main` / `root`
-3. Your app will be live at `https://YOUR_USERNAME.github.io/music-journal`
+3. Your app will be live at `https://brandonlee-2002.github.io/Music-Log/`
 
 ## License
 
